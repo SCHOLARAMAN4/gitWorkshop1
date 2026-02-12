@@ -4,3 +4,6 @@ const name="Aman";
 function getName(name){
     return name;
 }
+function getRollNumber(){
+    return "rollnumber";
+}
