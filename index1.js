@@ -7,6 +7,6 @@ function getName(name){
 function getRollNumber(){
     return "rollnumber";
 }
-function sale(){
-    return "sale";
+function feature(){
+    return "screen";
 }
